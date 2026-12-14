@@ -1,0 +1,6 @@
+[submodule "praxy"]
+	path = praxy
+	url = https://github.com/praxelhq/praxy.git
+[submodule "singing_engine/rvc/RVC-WebUI"]
+	path = singing_engine/rvc/RVC-WebUI
+	url = https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI.git

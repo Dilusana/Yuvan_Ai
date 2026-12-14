@@ -1,0 +1,76 @@
+# Python Virtual Environments
+.venv/
+.venv*/
+venv/
+ENV/
+env/
+**/site-packages/
+praxy/IndicF5/.venv_indicf5/
+singing_engine/.venv_singing/
+singing_engine/rvc/.venv_rvc/
+
+# Node & Frontend
+node_modules/
+dist/
+.vite/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Large temporary audio / caches
+*.tmp
+*.log
+.cache/
+
+# Local editor settings and backups
+.vscode/
+*.bak
+/app.py
+/main.py
+/app_backup.py
+/server_backup.py
+/voice_engine_backup.py
+
+# Local voice and TTS test recordings
+/ai_companion_reply.mp3
+/companion_reply.mp3
+/companion_voice.mp3
+/diagnostic_voice.wav
+/*_test*.mp3
+/*_test*.wav
+/my_voice.wav
+/persistent_voice_test*.wav
+/phonetic_voice_test.wav
+/pronunciation_test.wav
+/pure_tamil_test.wav
+/reference_12sec.wav
+/reference_12sec_24k.wav
+/tamil_test.wav
+/test_yuvan_voice.wav
+/tanglish_fixed_test.wav
+/trained_voice_test.wav
+/voice_reference.wav
+/voice_reference_transcript*.txt
+/yuvanpodcast-enhanced-v2.mp3
+
+# Local song media and generated singing-engine research data
+/singing_engine/audio/
+/singing_engine/output/
+/singing_engine/separated/
+/singing_engine/melodies/
+
+# OS specific
+Thumbs.db
+Desktop.ini
+.DS_Store

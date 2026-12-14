@@ -1,0 +1,17 @@
+# Yuvan AI — Core Dependencies (Python 3.11 / 3.14)
+fastapi>=0.110.0
+uvicorn>=0.28.0
+python-multipart>=0.0.9
+pydantic>=2.0.0
+
+# AI & Language Models
+anthropic>=0.30.0
+
+# Speech Recognition & Audio Processing
+faster-whisper>=1.0.0
+av>=11.0.0
+soundfile>=0.12.0
+numpy>=1.24.0
+
+# Text-to-Speech (Tamil Neural Voice)
+edge-tts>=6.1.0
